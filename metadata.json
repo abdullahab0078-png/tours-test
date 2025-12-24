@@ -1,0 +1,8 @@
+
+{
+  "name": "Zenith Voyages | Global Concierge",
+  "description": "The world's premier digital gateway to rare, private, and bespoke travel experiences. Curated by Zenith Voyages.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
